@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+data/processed/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Model cache
+.cache/
+models/
+*.pkl
+*.h5
+*.pt
+
+# Data outputs
+outputs/
+results/
+*.csv
+
+uv.lock
+.DS_Store
+
