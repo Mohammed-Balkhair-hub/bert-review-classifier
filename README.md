@@ -143,7 +143,6 @@ See comprehensive analysis in the training notebook.
 
 ## Notes
 
-- BERT embedding generation takes ~20-40 minutes on CPU (14k reviews)
 - Embeddings are saved to avoid recomputation on subsequent runs
 - All paths are absolute and managed through `config.py`
 - The project uses stratified train/test split for balanced classes
